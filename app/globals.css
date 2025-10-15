@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Base Theme - Dark blue background with Base blue accents */
+  --color-bg: #0a1929;
+  --color-fg: #e3f2fd;
+  --color-surface: #132f4c;
+  --color-primary: #0052ff;
+  --color-accent: #0066ff;
+  --color-success: #4caf50;
+  --color-warning: #ff9800;
+  --color-info: #2196f3;
+  --color-border: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="celo"] {
+  --color-bg: #000000;
+  --color-fg: #ffffff;
+  --color-surface: #1a1a1a;
+  --color-primary: #fbcc5c;
+  --color-accent: #ffd700;
+  --color-success: #4caf50;
+  --color-warning: #ff9800;
+  --color-info: #2196f3;
+  --color-border: rgba(251, 204, 92, 0.2);
+}
+
+[data-theme="solana"] {
+  --color-bg: #1a0b2e;
+  --color-fg: #ffffff;
+  --color-surface: #2d1b4e;
+  --color-primary: #9945ff;
+  --color-accent: #14f195;
+  --color-success: #4caf50;
+  --color-warning: #ff9800;
+  --color-info: #2196f3;
+  --color-border: rgba(153, 69, 255, 0.2);
+}
+
+[data-theme="coinbase"] {
+  --color-bg: #0a0b0d;
+  --color-fg: #ffffff;
+  --color-surface: #1652f0;
+  --color-primary: #0052ff;
+  --color-accent: #1652f0;
+  --color-success: #4caf50;
+  --color-warning: #ff9800;
+  --color-info: #2196f3;
+  --color-border: rgba(22, 82, 240, 0.2);
+}
+
+@layer base {
+  * {
+    @apply border-gray-700;
+  }
+  
+  body {
+    @apply bg-bg text-fg antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface rounded-lg shadow-lg;
+    background: rgba(19, 47, 76, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid;
+    border-color: var(--color-border);
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-accent transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+
+  .btn-secondary {
+    @apply bg-surface text-fg px-6 py-3 rounded-lg font-medium hover:bg-opacity-80 transition-all duration-200;
+    border: 1px solid;
+    border-color: var(--color-border);
+  }
+
+  .metric-card {
+    @apply glass-card p-4 hover:bg-opacity-70 transition-all duration-200;
+  }
+
+  .sidebar-icon {
+    @apply w-12 h-12 flex items-center justify-center rounded-lg hover:bg-surface transition-all duration-200 cursor-pointer;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
