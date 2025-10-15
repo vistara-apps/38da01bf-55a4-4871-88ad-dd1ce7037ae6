@@ -1,0 +1,14 @@
+{
+  "name": "SleepSync",
+  "description": "SleepSync is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://38da01bf-55a4-4871-88ad-dd1ce7037ae6.vercel.app",
+  "properties": {
+    "app": {
+      "name": "SleepSync",
+      "description": "SleepSync is a Base Mini App built with Zara.",
+      "url": "https://38da01bf-55a4-4871-88ad-dd1ce7037ae6.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

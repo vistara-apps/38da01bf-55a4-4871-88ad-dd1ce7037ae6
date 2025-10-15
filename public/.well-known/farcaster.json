@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "SleepSync",
+    "subtitle": "Built with Zara",
+    "description": "SleepSync is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://app-e7037ae6-mc9u.vercel.app",
+    "splashImageUrl": "https://app-e7037ae6-mc9u.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://app-e7037ae6-mc9u.vercel.app/image.png",
+    "tagline": "SleepSync",
+    "screenshotUrls": [
+      "https://app-e7037ae6-mc9u.vercel.app/screenshot.png",
+      "https://app-e7037ae6-mc9u.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://app-e7037ae6-mc9u.vercel.app/api/webhook"
+  }
+}
